@@ -1,5 +1,11 @@
-import './style.css'
-
+//import './style.css'
+//import './topics/01-basic-types';
+//import './topics/02-object-interface';
+//import './topics/03-funcions';
+//import './topics/04-homework-types';
+//import  './topics/hola.ts';
+import './topics/06-function-destructuring.ts';
+import './topics/07-import-export.ts';
 const app = document.querySelector<HTMLDivElement>('#app')!;
 
 app.innerHTML = "Hola Mundo!";
