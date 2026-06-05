@@ -27,4 +27,4 @@ Based on the Angular learning path and TypeScript fundamentals taught by Fernand
 
 ## Author
 
-saynedev
+Saynedev
